@@ -137,7 +137,7 @@ The `IMPACT_THRESHOLD` value in the code may need adjustment based on your speci
 
 ## 📸 Demo
 
-![Uploading Screenshot (317).png…]()
+<img width="1466" height="868" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/97c3371f-6301-43d4-aef2-583e9a826386" />
 
 ---
 
