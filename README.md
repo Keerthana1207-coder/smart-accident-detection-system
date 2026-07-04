@@ -137,7 +137,7 @@ The `IMPACT_THRESHOLD` value in the code may need adjustment based on your speci
 
 ## 📸 Demo
 
-![alt text](<Screenshot (317)-1.png>)
+![Uploading Screenshot (317).png…]()
 
 ---
 
